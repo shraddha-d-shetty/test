@@ -1,1 +1,1 @@
-select * from tblusers  limit  10
+select * from tblusers  limit  1
